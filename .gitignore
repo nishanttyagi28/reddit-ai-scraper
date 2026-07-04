@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Scraper output
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
+reddit_ai_content_*.json
